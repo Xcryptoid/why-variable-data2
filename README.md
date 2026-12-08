@@ -3,7 +3,7 @@
 Entry for the make.fun competition
 [Why Every Variable Is Now data2: The One-Liner](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff).
 
-[![Competition](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![Competition](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 [![Rank](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/Xcryptoid/why-variable-data2/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 [![Reward](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/Xcryptoid/why-variable-data2/reward.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 
